@@ -1,4 +1,3 @@
-# Cloud Normal Estimation
 Normal Estimation is the process by which a point cloud is colored by the angles that the different planes in that cloud make with the ground. Our function for performing this operation is: 
 
 `cloud_object_segmentation::normal_segmentation::estimate_normals`
