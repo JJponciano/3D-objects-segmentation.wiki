@@ -25,8 +25,8 @@ int main(int argc, char *argv[])
     /* both parameters are used for pcl's kd-tree radius search function
        the first parameter is the radius and defines the area in which we search for each point's neighbors
        the second parameter is max_neighbs and defines the maximum number of neighbors returned 
-       by the kd-tree radius search
-       result_cloud_ptr = normal_segmentation::estimate_normals(0.5, 50); */
+       by the kd-tree radius search */
+       result_cloud_ptr = normal_segmentation::estimate_normals(0.5, 50);
 
     // exporting the colored cloud to a file
     io::export_cloud("C:Documents/Clouds/normal_estimation_test.txt", result_cloud_ptr);
