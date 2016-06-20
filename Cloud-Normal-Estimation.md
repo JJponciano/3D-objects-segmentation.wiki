@@ -49,7 +49,7 @@ After the normal vector has been calculated we color its origin in 2 steps:
 **Step 1:** normalize the normal (mapping its 3 coordinates from `]-INF, +INF[` to `[0, 1]`);  
 **Step 2:** calculate each of the RGB components of the point as such:
 
-```
+```c++
 point.red <- normalized_normal.x * 255 
 point.green <- normalized_normal.y * 255
 point.blue <- normalized_normal.z * 255
