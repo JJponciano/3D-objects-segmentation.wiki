@@ -1,3 +1,4 @@
+## Implementation Sampe
 Normal Estimation is the process by which a point cloud is colored by the angles that the different planes in that cloud make with the ground. Our function for performing this operation is: 
 
 `cloud_object_segmentation::normal_segmentation::estimate_normals`
@@ -36,4 +37,5 @@ int main(int argc, char *argv[])
 ```
 This code should color every similarly angled plane in your cloud with the same color.
 
-**NOTE:** For more information on the optimal values of the `radius` and `max_neighbs` as well as result images please refer to the report.
+## Explanation 
+In this algorithm, the point cloud is represented as a k-d tree and for each point of the cloud we find its n closest neighbors (given by the `max_neighbs` parameter) within a certain radius (the radius search function of the k-d tree returns all of the points’ neighbors, including the point itself). We then calculate the absolute coordinates of the normal vector in our point to each of the planes that our point forms with its neighbors taken two by two. Finally, we average all of these normal vectors to obtain an accurate normal in our point to the larger plane.
