@@ -7,6 +7,12 @@ namespace cloud_object_segmentation
 {
     namespace normal_segmentation
     {
+        /**
+         * @brief estimate_normals is a function that estimates the normal vectors of a point cloud
+         * @param cloud_ptr is a pointer to the point cloud to estimates the normal vectors of
+         * @param radius defines the range in which the k-d tree of cloud will look for the closest neighbours of a given point of the cloud
+         * @param max_neighbs is the maximum number of neighbours the kd-tree search function should return
+         */
         estimate_normals(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud_ptr, float radius, int max_neighbs);
     }
 }
