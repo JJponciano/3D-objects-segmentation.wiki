@@ -18,7 +18,7 @@ namespace cloud_object_segmentation
 }
 ```
 ## How-To
-Here is an example of how to use it when given a point cloud stored in a `.txt` file:
+Here is an example of how to use normal estimation when given a point cloud stored in a `.txt` file:
 
 ```c++
 #include <cos/normal_segmentation/normal_estimation.h>
