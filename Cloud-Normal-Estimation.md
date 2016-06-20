@@ -1,7 +1,9 @@
 ## Implementation Sampe
 Normal Estimation is the process by which a point cloud is colored by the angles that the different planes in that cloud make with the ground. Our function for performing this operation is: 
 
-`cloud_object_segmentation::normal_segmentation::estimate_normals`
+```c++ 
+cloud_object_segmentation::normal_segmentation::estimate_normals(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud_ptr, float radius, int max_neighbs)
+```
 
 Here is an example of how to use it when given a point cloud stored in a `.txt` file:
 
@@ -27,7 +29,7 @@ int main(int argc, char *argv[])
        the first parameter is the radius and defines the area in which we search for each point's neighbors
        the second parameter is max_neighbs and defines the maximum number of neighbors returned 
        by the kd-tree radius search */
-    result_cloud_ptr = normal_segmentation::estimate_normals(0.5, 50);
+    result_cloud_ptr = normal_segmentation::estimate_normals(base_cloud_ptr, 0.5, 50);
 
     // exporting the colored cloud to a file
     io::export_cloud("C:Documents/Clouds/normal_estimation_test.txt", result_cloud_ptr);
@@ -37,5 +39,18 @@ int main(int argc, char *argv[])
 ```
 This code should color every similarly angled plane in your cloud with the same color.
 
-## Explanation 
-In this algorithm, the point cloud is represented as a k-d tree and for each point of the cloud we find its n closest neighbors (given by the `max_neighbs` parameter) within a certain radius (the radius search function of the k-d tree returns all of the points’ neighbors, including the point itself). We then calculate the absolute coordinates of the normal vector in our point to each of the planes that our point forms with its neighbors taken two by two. Finally, we average all of these normal vectors to obtain an accurate normal in our point to the larger plane.
+## Explanation
+### Calculating the Normal Vector to the Plane
+In this algorithm, the point cloud is represented as a k-d tree and for each point of the cloud we find its n closest neighbors (given by the `max_neighbs` parameter) within a certain radius (the radius search function of the k-d tree returns all of the points’ neighbors, including the point itself). We then calculate the absolute coordinates of the normal vector having its origin in our point to each of the planes that our point forms with its neighbors taken two by two. Finally, we average all of these normal vectors to obtain an accurate normal in our point to the larger plane.
+
+### Coloring the Point
+After the normal vector has been calculated we color its origin in 2 steps:
+
+**Step 1:** normalize the normal (mapping its 3 coordinates from `]-INF, +INF[` to `[0, 1]`);  
+**Step 2:** calculate each of the RGB components of the point as such:
+
+```
+point.red <- normalized_normal.x * 255 
+point.green <- normalized_normal.y * 255
+point.blue <- normalized_normal.z * 255
+```
