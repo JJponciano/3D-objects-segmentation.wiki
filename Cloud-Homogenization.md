@@ -6,6 +6,13 @@ namespace cloud_object_segmentation
 {
     namespace cloud_manip
     {
+        /**
+         * @brief homogenize_cloud homogenizes the similar colors within a cloud
+         * @details if two points have similar but not identical colors they will be attributed the same color
+         * @param cloud a pointer to the point cloud to be homogenized
+         * @param epsilon defines the 3 dimensions of the cube used to regroup colors
+         * @throw std::invalid_argument if cloud_ptr is equal to nullptr or if epsilon is null
+         */
         homogenize_cloud(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud_ptr, short epsilon);
     }
 }
