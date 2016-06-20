@@ -36,16 +36,18 @@ int main(int argc, char *argv[])
     pcl::PointCloud<pcl::PointXYZRGB>::Ptr base_cloud_ptr;
 
     // reading cloud from .txt file
-    
     base_cloud_ptr = io::import_cloud("C:/Documents/Clouds/sample_cloud.txt");
 
     // extracting depth image;
     // the second parameter is used for delimiting the x cases of the image
     image_greyscale gs_img = image_processing::cloud_to_depth_image(base_cloud_ptr, 1);
 
-    // writing image to file
+    // writing image to a pgm file
     io::export_greyscale_image("C:/Documents/Depth_Images/gs_img_sample.pgm", gs_img);
 
     return 0;
 }
 ```
+
+## Explanation
+The algorithm coverts each 3D point in the point cloud into a 2D grey scale point, meaning that the latter keeps the former's original x and y coordinates, but the z coordinate is turned into a grey scale value (mapped from `[min_z, max_z]` to `[0, 255]`). The resulting points are then placed on a grey scale image by the values of their coordinates (if two points correspond to the same pixel on the image then the one with the biggest grey scale value will take the place).
