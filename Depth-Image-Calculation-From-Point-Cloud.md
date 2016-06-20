@@ -22,7 +22,7 @@ namespace cloud_object_segmentation
 Here is how we can extract a depth image from a point cloud stored in a `.txt` file:
 
 ```c++
-#include <cos/normal_segmentation/image_processing.h>
+#include <cos/tools/image_processing.h>
 #include <cos/io/cloud_io.h>
 #include <cos/io/image_io.h>
 
