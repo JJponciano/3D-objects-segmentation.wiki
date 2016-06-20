@@ -51,7 +51,7 @@ int main(int argc, char *argv[])
 ```
 This code should color every similarly angled plane in your cloud with the same color.
 
-## Algorithm
+## Explanation
 ### Calculating the Normal Vector to the Plane
 In this algorithm, the point cloud is represented as a k-d tree and for each point of the cloud we find its n closest neighbors (given by the `max_neighbs` parameter) within a certain radius (the radius search function of the k-d tree returns all of the points’ neighbors, including the point itself). We then calculate the absolute coordinates of the normal vector having its origin in our point to each of the planes that our point forms with its neighbors taken two by two. Finally, we average all of these normal vectors to obtain an accurate normal in our point to the larger plane.
 
