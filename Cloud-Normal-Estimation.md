@@ -23,7 +23,7 @@ int main(int argc, char *argv[])
     pcl::PointCloud<pcl::PointXYZRGB>::Ptr result_cloud_ptr;
 
     // reading cloud from .txt file
-    base_cloud_ptr = io::import_cloud(cloud_import_path);
+    base_cloud_ptr = io::import_cloud("C:/Documents/Clouds/sample_cloud.txt");
 
     /* both parameters are used for pcl's kd-tree radius search function
        the first parameter is the radius and defines the area in which we search for each point's neighbors
@@ -32,7 +32,7 @@ int main(int argc, char *argv[])
     result_cloud_ptr = normal_segmentation::estimate_normals(base_cloud_ptr, 0.5, 50);
 
     // exporting the colored cloud to a file
-    io::export_cloud("C:Documents/Clouds/normal_estimation_test.txt", result_cloud_ptr);
+    io::export_cloud("C:/Documents/Clouds/normal_estimation_test.txt", result_cloud_ptr);
 
     return 0;
 }
