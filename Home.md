@@ -1,1 +1,7 @@
-Welcome to the 3D-objects-segmentation wiki!
+Welcome to the 3D-objects-segmentation wiki, a place where you can understand and learn how to use the core features of the Cloud Object Segmentation library. Click [**here**](https://github.com/JJponciano/3D-objects-segmentation/wiki/1.-Cloud-Normal-Estimation) to get started.
+
+Other useful links:
+
+1. [**PCL Documentation**](http://pointclouds.org/documentation/)  
+2. [**OpenCV Documentation**](http://opencv.org/documentation.html)  
+3. [**C++ Standard Library Information**](http://www.cplusplus.com/)
