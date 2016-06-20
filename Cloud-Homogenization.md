@@ -1,0 +1,41 @@
+## Description
+Cloud homogenization is the process by which the number of colors in a point cloud resulted from a normal estimation operation is reduced. This is needed so that the objects with many small angle variations (e.g. the ground) can still be identified as one surface. 
+
+```c++
+cloud_object_segmentation::cloud_manip::homogenize_cloud(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud_ptr, short epsilon)
+```
+
+## How-To
+Homogenizing a colored cloud is done like this:
+
+```c++
+#include <cos/io/cloud_io.h>
+#include <cos/tools/cloud_manip.h>
+
+#include <pcl/point_cloud.h>
+#include <pcl/point_types.h>
+
+using namespace cloud_object_segmentation;
+
+int main(int argc, char *argv[])
+{
+    pcl::PointCloud<pcl::PointXYZRGB>::Ptr base_cloud_ptr;
+    pcl::PointCloud<pcl::PointXYZRGB>::Ptr homogenized_cloud_ptr;
+ 
+    // reading cloud from a file
+    base_cloud_ptr = io::import_cloud("C:/Documents/Clouds/sample_cloud.txt");
+
+    // the second parameter (epsilon) determines the number of colors in the end cloud;
+    // the bigger the value, the smaller the number of colors;
+    // with a value of 200 (as seen below), there are 3-4 colors in the end cloud
+    homogenized_cloud_ptr = cloud_manip::homogenize_cloud(base_cloud_ptr, 200);
+
+    // writing cloud to file
+    io::export_cloud("C:/Documents/Clouds/homogenized_cloud.txt", homogenized_cloud_ptr);
+   
+    return 0;
+}
+```
+## Explanation
+Reducing the number of colors in a point cloudmeans attributing one same color to the points having normal vectors with similar values within a certain range. For this, the `RGB` component values of a point need to be discretized; this is done by establishing the maximum number of classes for all components (e.g. dividing 255 by 10 will give us 25 classes for each component) and then distributing the points in their respective classes as can be seen in the following image.
+![](https://s32.postimg.org/4nfpd91hx/point_discretization_2.png)
