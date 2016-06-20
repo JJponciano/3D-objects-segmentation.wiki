@@ -1,10 +1,10 @@
-## How-To
+## Brief Description
 Normal Estimation is the process by which a point cloud is colored by the angles that the different planes in that cloud make with the ground. Our function for performing this operation is: 
 
 ```c++ 
 cloud_object_segmentation::normal_segmentation::estimate_normals(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud_ptr, float radius, int max_neighbs)
 ```
-
+## How-To
 Here is an example of how to use it when given a point cloud stored in a `.txt` file:
 
 ```c++
