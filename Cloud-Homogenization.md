@@ -49,6 +49,15 @@ int main(int argc, char *argv[])
     return 0;
 }
 ```
+
+## Results
+
+**Before Cloud Homogenization**
+<img src="https://s32.postimg.org/5082a9cat/result_cloud_1.png">
+
+**After Cloud Homogenization**
+<img src="https://s31.postimg.org/42fzw9i4b/cloud_homogenization_test_200.png">
+
 ## Explanation
 Reducing the number of colors in a point cloudmeans attributing one same color to the points having normal vectors with similar values within a certain range. For this, the `RGB` component values of a point need to be discretized; this is done by establishing the maximum number of classes for all components (e.g. dividing 255 by 10 will give us 25 classes for each component) and then distributing the points in their respective classes as can be seen in the following image.
 ![](https://s32.postimg.org/4nfpd91hx/point_discretization_2.png)
