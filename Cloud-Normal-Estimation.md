@@ -53,7 +53,7 @@ int main(int argc, char *argv[])
 The above code should color every similarly angled plane in your cloud with the same color, as can be seen in the following pictures:
 
 **Before Normal Estimation**
-<img src="https://tp8mzg-ch3301.files.1drv.com/y3mTO08T3Bsa1pMJ3MBp7Y42emYMDjKy3hRiRJEvTVHQuEKXrWa4gP8u-zvO9BEEv0lSDMssVZg2ZKhqJEgGIPMPm2KYbLqrc_HwRH03k7_Bmmt6LRBcUJEcM3rfNYyC2ka6JkfYqrUp2ACaw_LWgGhFw?width=1024&height=517&cropmode=none" width="1024" height="517" />
+<img src="https://tp8mzg-ch3301.files.1drv.com/y3mTO08T3Bsa1pMJ3MBp7Y42emYMDjKy3hRiRJEvTVHQuEKXrWa4gP8u-zvO9BEEv0lSDMssVZg2ZKhqJEgGIPMPm2KYbLqrc_HwRH03k7_Bmmt6LRBcUJEcM3rfNYyC2ka6JkfYqrUp2ACaw_LWgGhFw?width=1024&height=514&cropmode=none" />
 
 **After Normal Estimation**
 <img src="https://uq9pwq-ch3301.files.1drv.com/y3mCdIj36xCRbMcreTXK2mASAYrPFukUi8JWtP4AJeIGGQvWuuUxL5Pl21t1iZ64lYT249GxgFA8twnnpaekcS5PrwMNZGSNLykuwdBq1S-7eCaLwNRibWAw_6xjxkVZUxRKfVXUHie4ZPgbjlt3uCnVg?width=1024&height=517&cropmode=none" />
