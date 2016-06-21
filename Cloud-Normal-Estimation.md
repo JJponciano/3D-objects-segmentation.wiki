@@ -49,7 +49,15 @@ int main(int argc, char *argv[])
     return 0;
 }
 ```
-This code should color every similarly angled plane in your cloud with the same color.
+
+## Results
+The above code should color every similarly angled plane in your cloud with the same color, as can be seen in the following pictures:
+
+**Before Normal Estimation**
+<img src="https://s32.postimg.org/xskwsok91/sample_cloud_1.png">
+
+**After Normal Estimation**
+<img src="https://s32.postimg.org/5082a9cat/result_cloud_1.png">
 
 ## Explanation
 ### Calculating the Normal Vector to the Plane
@@ -66,3 +74,5 @@ point.red <- normalized_normal.x * 255
 point.green <- normalized_normal.y * 255
 point.blue <- normalized_normal.z * 255
 ```
+
+
