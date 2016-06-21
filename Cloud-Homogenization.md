@@ -2,6 +2,8 @@
 Cloud homogenization is the process by which the number of colors in a point cloud resulted from a normal estimation operation is reduced. This is needed so that the objects with many small angle variations (_e.g._ the ground) can still be identified as one surface. 
 
 ```c++
+
+**Function Header**
 namespace cloud_object_segmentation
 {
     namespace cloud_manip
