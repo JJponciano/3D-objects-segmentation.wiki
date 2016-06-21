@@ -53,10 +53,10 @@ int main(int argc, char *argv[])
 ## Results
 
 **Before Cloud Homogenization**
-<img src="https://s32.postimg.org/5082a9cat/result_cloud_1.png">
+<img src="https://uq9pwq-ch3301.files.1drv.com/y3mCdIj36xCRbMcreTXK2mASAYrPFukUi8JWtP4AJeIGGQvWuuUxL5Pl21t1iZ64lYT249GxgFA8twnnpaekcS5PrwMNZGSNLykuwdBq1S-7eCaLwNRibWAw_6xjxkVZUxRKfVXUHie4ZPgbjlt3uCnVg?width=1024&height=517&cropmode=none" />
 
 **After Cloud Homogenization**
-<img src="https://s31.postimg.org/42fzw9i4b/cloud_homogenization_test_200.png">
+<img src="https://uq9qwq-ch3301.files.1drv.com/y3mZBFhwimD4PZ9_osqB5KQ23WsNBwxLM3-CyI-7R1PjU9nZwXTUg-p-AUb_uDZLofGNzrjAAylmpfGrS_agtXALunlnZUbjEIm2ImRxhZirX0BDg3m87eTRuuJFRqiwW1xaNo-IHQsEa2KqXb21d6NdA?width=1024&height=518&cropmode=none" />
 
 ## Explanation
 Reducing the number of colors in a point cloudmeans attributing one same color to the points having normal vectors with similar values within a certain range. For this, the `RGB` component values of a point need to be discretized; this is done by establishing the maximum number of classes for all components (e.g. dividing 255 by 10 will give us 25 classes for each component) and then distributing the points in their respective classes as can be seen in the following image.
