@@ -60,4 +60,4 @@ int main(int argc, char *argv[])
 
 ## Explanation
 Reducing the number of colors in a point cloudmeans attributing one same color to the points having normal vectors with similar values within a certain range. For this, the `RGB` component values of a point need to be discretized; this is done by establishing the maximum number of classes for all components (e.g. dividing 255 by 10 will give us 25 classes for each component) and then distributing the points in their respective classes as can be seen in the following image.
-![](https://s32.postimg.org/4nfpd91hx/point_discretization_2.png)
+<img src="https://vp9qwq-ch3301.files.1drv.com/y3m0LqktgMtSgkAuv693qdYZiADuO3jxM6vDaRbLFY-pb5-nDB5kkuyfFqp8LV68v1SgykiJYU_vA2yZVVHZ8fOB1PO2P__iRQ5iylGU2ulIVS8OE0bliD98MWPvCuJO6EUO8GFQyAHED2FzlP2QZfZ_w?width=1024&height=536&cropmode=none" />
