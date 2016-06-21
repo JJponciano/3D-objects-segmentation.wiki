@@ -34,3 +34,13 @@ int main(int argc, char *argv[])
     return 0;
 }
 ```
+***
+
+##Results
+Before the application of the algorithm:
+![](https://s32.postimg.org/atb882oet/table.png)
+
+After:
+
+![](https://s32.postimg.org/92s76l6vp/table_Res.png)
+
