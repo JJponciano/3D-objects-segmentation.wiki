@@ -49,7 +49,6 @@ int main(int argc, char *argv[])
     return 0;
 }
 ```
-
 ## Results
 The above code should color every similarly angled plane in your cloud with the same color, as can be seen in the following pictures:
 
