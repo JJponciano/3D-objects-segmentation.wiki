@@ -17,7 +17,6 @@ namespace cloud_object_segmentation
     }
 }
 ```
-
 ## How-To
 This sample shows how to detect contours on a `.pgm` image:
 
@@ -39,6 +38,12 @@ int main(int argc, char *argv[])
     return 0;
 }
 ```
+## Results
+**Before Contour Detection**
+<img src="https://uq9owq-ch3301.files.1drv.com/y3mioc9vyc8FHhtojyilUK27Cl1NFrYM3DuwmrzOadiX02EpBtqnnHxmp7E0iGx-HjJGwrots2kGv71KO9MNGVO2PgIBdpeFQznYUglHh3n4dtK02zFghgvVIuTupqHj4mDsQpLuZf4RHxS95ZZZFOsZg?width=1900&height=901&cropmode=none" />
+
+**After Contour Detection**
+<img src="https://tp8lzg-ch3301.files.1drv.com/y3mWPWyJQtmNsXnfJpkwqN1g2lXOVXHzTusOTLhKbz8Cotn5lK4zKziCGKN9SBeSzy9RX7ptdP10Sxo_HoJ8El2ZnrYKxovPWY9WbI4l9PHmp_zOU-WE52lxnmUsOorOCDjwnSjf5Qx1NBu4G_1ESu3NA?width=1024&height=502&cropmode=none" />
 
 ## Explanation
 The algorithm consists only of applying the following operations on the grey scale image (in order): [histogram calculation](http://docs.opencv.org/2.4/doc/tutorials/imgproc/histograms/histogram_calculation/histogram_calculation.html), [histogram equalization](http://docs.opencv.org/2.4/doc/tutorials/imgproc/histograms/histogram_equalization/histogram_equalization.html) and the [Sobel Operator](http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/sobel_derivatives/sobel_derivatives.html) (gradient calculation). 
