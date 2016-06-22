@@ -65,4 +65,5 @@ Reducing the number of colors in a point cloudmeans attributing one same color t
 
 
 ***
+**Previous Section:** [Cloud Normal Estimation](https://github.com/JJponciano/3D-objects-segmentation/wiki/Cloud-Normal-Estimation)  
 **Next Section:** _Currently Unavailable_
