@@ -10,10 +10,12 @@ namespace cloud_object_segmentation
         /**
          * @brief cloud_to_depth creates a depth image based on a point cloud
          * @param cloud_ptr is a pointer to our point cloud
-         * @param x_epsilon is used for delimiting the x cases of the image
+         * @param width is the width of the image
+         * @param height is the height of the image
          * @return the depth image
          */
-        image_greyscale cloud_to_depth_image(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud_ptr, float x_epsilon);
+        image_greyscale cloud_to_depth_image(pcl::PointCloud<pcl::PointXYZRGB>::Ptr cloud_ptr, 
+                                             size_t width, size_t height);
     }
 }
   
@@ -40,7 +42,7 @@ int main(int argc, char *argv[])
 
     // extracting depth image;
     // the second parameter is used for delimiting the x cases of the image
-    image_greyscale gs_img = image_processing::cloud_to_depth_image(base_cloud_ptr, 1);
+    image_greyscale gs_img = image_processing::cloud_to_depth_image(base_cloud_ptr, 500, 1200);
 
     // writing image to a pgm file
     io::export_greyscale_image("C:/Documents/Depth_Images/gs_img_sample.pgm", gs_img);
