@@ -74,4 +74,7 @@ point.green <- normalized_normal.y * 255
 point.blue <- normalized_normal.z * 255
 ```
 
+***
+**Next Section:** [Cloud Homogenization](https://github.com/JJponciano/3D-objects-segmentation/wiki/Cloud-Homogenization)
+
 
