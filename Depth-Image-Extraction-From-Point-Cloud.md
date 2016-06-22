@@ -59,3 +59,7 @@ int main(int argc, char *argv[])
 
 ## Explanation
 The algorithm coverts each 3D point in the point cloud into a 2D grey scale point, meaning that the latter keeps the former's original x and y coordinates, but the z coordinate is turned into a grey scale value (mapped from `[min_z, max_z]` to `[0, 255]`). The resulting points are then placed on a grey scale image by the values of their coordinates (if two points correspond to the same pixel on the image then the one with the biggest grey scale value will take the place).
+
+
+***
+**Related Page:** [Contour Detection on Depth Images](https://github.com/JJponciano/3D-objects-segmentation/wiki/Contour-Detection-on-Grey-Scale-Images)
