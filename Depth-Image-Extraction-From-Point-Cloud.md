@@ -41,7 +41,7 @@ int main(int argc, char *argv[])
     base_cloud_ptr = io::import_cloud("C:/Documents/Clouds/sample_cloud.txt");
 
     // extracting depth image;
-    // the second parameter is used for delimiting the x cases of the image
+    // the second and third parameters are width and height of the image respectively
     image_greyscale gs_img = image_processing::cloud_to_depth_image(base_cloud_ptr, 500, 1200);
 
     // writing image to a pgm file
