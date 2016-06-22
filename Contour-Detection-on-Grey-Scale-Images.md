@@ -47,3 +47,6 @@ int main(int argc, char *argv[])
 
 ## Explanation
 The algorithm consists only of applying the following operations on the grey scale image (in order): [histogram calculation](http://docs.opencv.org/2.4/doc/tutorials/imgproc/histograms/histogram_calculation/histogram_calculation.html), [histogram equalization](http://docs.opencv.org/2.4/doc/tutorials/imgproc/histograms/histogram_equalization/histogram_equalization.html) and the [Sobel Operator](http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/sobel_derivatives/sobel_derivatives.html) (gradient calculation). 
+
+***
+**Related Page:**[Depth Image Extraction From Point Cloud](https://github.com/JJponciano/3D-objects-segmentation/wiki/Depth-Image-Extraction-From-Point-Cloud)
