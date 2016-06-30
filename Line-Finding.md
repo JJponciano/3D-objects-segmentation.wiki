@@ -36,5 +36,11 @@ int main(int argc, char *argv[])
 ```
 ***
 
+##Results
+Before the application of the algorithm:
+![](https://s31.postimg.org/7ofkikbm3/before.png)
 
+After:
+
+![](https://s31.postimg.org/mvvk2x3gr/after.png)
 
